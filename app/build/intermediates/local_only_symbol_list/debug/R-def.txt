@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_placeholder
+id imgThumbnail
+id recyclerView
+id sentimentStrip
+id tvDescription
+id tvSource
+id tvTime
+id tvTitle
+layout activity_main
+layout item_article
+string app_name

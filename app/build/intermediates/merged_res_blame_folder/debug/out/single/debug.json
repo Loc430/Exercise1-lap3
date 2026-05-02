@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.newsapp-merged_res-40:/layout_item_article.xml.flat",
+        "source": "com.example.newsapp-main-42:/layout/item_article.xml"
+    },
+    {
+        "merged": "com.example.newsapp-merged_res-40:/layout_activity_main.xml.flat",
+        "source": "com.example.newsapp-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.newsapp-merged_res-40:/drawable_ic_placeholder.xml.flat",
+        "source": "com.example.newsapp-main-42:/drawable/ic_placeholder.xml"
+    }
+]
